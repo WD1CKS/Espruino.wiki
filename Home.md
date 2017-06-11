@@ -1,4 +1,4 @@
-Blew up my MD-390 setting C4 high while RXing.  Don't do that.  :-)
+Blew up my MD-390 calling C4.toggle() (which returned true) while RXing.  Don't do that.  :-)
 
 Here's the code I was working on... the pins in set_vco() may be wrong.  Refer to func_47802 in the disassembly.  The clock seems inverted from the SKY72310 datasheet.  Another thing to look at is the pin speed.
 
