@@ -16,6 +16,7 @@ function set_vco(freq) {
   var dividend = Math.round(divider * (fractional - divider - 32));
 
   function prog_sky(addr, val) {
+    var i;
     var cmb = ((addr & 0xf) << 11) | (val & 0xfff);
     D11.reset();
     E4.set();
